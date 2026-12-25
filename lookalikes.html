@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="常见容易混淆或非常相似的国旗对照，说明颜色顺序、比例、徽记和图案的区别。">
+    <meta name="theme-color" content="#f4efe5">
+    <title>易混淆国旗 · 国旗记忆</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231e2c44'/%3E%3Crect x='14' y='18' width='36' height='28' rx='3' fill='%23fbf8f1'/%3E%3Cpath d='M32 18h15a3 3 0 0 1 3 3v22a3 3 0 0 1-3 3H32z' fill='%23c4513b'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="lookalikes.css">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-main">
+          <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>FLAG LOOKALIKES</p>
+          <h1>易混淆国旗</h1>
+          <p class="hero-text">这些国旗长得很像，但都属于不同国家。先看颜色顺序和比例，再看中央的徽记与图案。</p>
+        </div>
+        <div class="hero-badge">
+          <span class="badge-number" id="lookalike-count">15</span>
+          <span class="badge-label">组对照</span>
+        </div>
+      </header>
+
+      <main class="panel lookalike-panel">
+        <div class="lookalike-top">
+          <p class="lookalike-lead">点击国旗可以打开大图，慢慢对照细节。每组最后一句是最关键的区分点。</p>
+          <a class="btn btn-quiet" href="index.html">← 返回国旗记忆</a>
+        </div>
+
+        <div class="compare-list" id="compare-list"></div>
+
+        <div class="lookalike-footer">
+          <a class="btn btn-primary" href="index.html">返回学习页</a>
+        </div>
+      </main>
+
+      <footer class="site-footer">
+        <span>常见易混国旗对照</span>
+        <span class="footer-dot" aria-hidden="true"></span>
+        <span>并非全部相似国旗</span>
+        <span class="footer-dot" aria-hidden="true"></span>
+        <span>国旗素材：<a href="https://flagcdn.com" target="_blank" rel="noreferrer">flagcdn.com</a></span>
+      </footer>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="lookalikes.js"></script>
+    <script src="lookalikes-render.js"></script>
+  </body>
+</html>
